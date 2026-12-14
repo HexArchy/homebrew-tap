@@ -1,9 +1,9 @@
 cask "hex-launcher" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "0.4.8"
-  sha256 arm:   "aaba5a78264667a771771024ad5cb80028c3078834a831efe8629432cfa00b56",
-         intel: "5b4e0ed72326b3aeac8f46e5c1cca89ace42196a19478f3cf3662c5234cf5c5e"
+  version "0.4.9"
+  sha256 arm:   "527d14f0fd78d6c43389f35e75def3231e00ff920397e911722341fce7937c7e",
+         intel: "adb0b1e866948f6a72dd8de35b854d527e92cc06c3ffd76e0cba25482299f678"
 
   url "https://github.com/HexArchy/hex-launcher/releases/download/v#{version}/HexLauncher-#{version}-darwin-#{arch}.dmg"
   name "Hex Launcher"
