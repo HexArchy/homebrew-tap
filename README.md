@@ -1,6 +1,6 @@
 # Homebrew tap for Hex Launcher
 
-Unofficial-style personal tap for [Hex Launcher](https://github.com/HexArchy/hex-launcher), a calm, console-style home screen for the games of all your launchers.
+Personal tap for [Hex Launcher](https://github.com/HexArchy/hex-launcher), a calm, console-style home screen for the games of all your launchers.
 
 ```sh
 brew install --cask hexarchy/tap/hex-launcher
